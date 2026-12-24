@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HiLCoE Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Top bar: links on the right -->
+  <header class="top-bar">
+    <nav>
+      <a href="https://mail.google.com">Gmail</a>
+      <a href="https://www.google.com/imghp">Images</a>
+      <span class="avatar">D</span>
+    </nav>
+  </header>
+
+  <!-- 2. Main area: logo, search box and buttons -->
+  <main>
+    <h1 class="logo">
+      <span class="blue">D</span><span class="red">a</span><span class="yellow">w</span><span class="blue">i</span><span class="green">t</span><span class="red">!</span>
+    </h1>
+
+    <!-- The form sends what you type to Google, so the search really works -->
+    <form class="search-form" action="https://www.google.com/search" method="get">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+        <input type="text" name="q" placeholder="Search the web" required>
+      </div>
+
+      <div class="buttons">
+        <button type="submit">Search</button>
+        <button type="submit" name="btnI" value="1">I'm Feeling Lucky</button>
+      </div>
+    </form>
+
+    <p class="credit">Built by <a href="https://github.com/AMD467">AMD467</a> at GDG on Campus · HiLCoE</p>
+  </main>
+
+  <!-- 3. Footer: grey bar at the bottom -->
+  <footer>
+    <div class="footer-top">Ethiopia</div>
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="https://github.com/AMD467/my-first-website">Source code</a>
+        <a href="https://gdg.community.dev">GDG</a>
+      </div>
+      <p>Practice project · not affiliated with Google</p>
+    </div>
+  </footer>
+
+</body>
+</html>
